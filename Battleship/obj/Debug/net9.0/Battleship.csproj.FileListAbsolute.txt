@@ -1,0 +1,14 @@
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\Battleship.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\Battleship.AssemblyInfoInputs.cache
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\Battleship.AssemblyInfo.cs
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\Battleship.csproj.CoreCompileInputs.cache
+C:\Users\hiago\Desktop\Battleship\Battleship\bin\Debug\net9.0\Battleship.exe
+C:\Users\hiago\Desktop\Battleship\Battleship\bin\Debug\net9.0\Battleship.deps.json
+C:\Users\hiago\Desktop\Battleship\Battleship\bin\Debug\net9.0\Battleship.runtimeconfig.json
+C:\Users\hiago\Desktop\Battleship\Battleship\bin\Debug\net9.0\Battleship.dll
+C:\Users\hiago\Desktop\Battleship\Battleship\bin\Debug\net9.0\Battleship.pdb
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\Battleship.dll
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\refint\Battleship.dll
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\Battleship.pdb
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\Battleship.genruntimeconfig.cache
+C:\Users\hiago\Desktop\Battleship\Battleship\obj\Debug\net9.0\ref\Battleship.dll
